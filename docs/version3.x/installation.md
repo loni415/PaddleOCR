@@ -4,6 +4,9 @@ comments: true
 
 # 安装
 
+!!! tip "高性能服务器安装指南"
+    如果您在配备现代 NVIDIA GPU(RTX 40/50 系列)、Python 3.13+ 的高性能服务器上安装 PaddleOCR,或遇到兼容性问题,请参阅[高性能服务器安装指南](deployment/advanced_server_installation.md)获取详细说明和故障排除。
+
 # 1. 安装飞桨框架
 
 安装飞桨 PaddlePaddle 时，支持通过 Docker 安装和通过 pip 安装。

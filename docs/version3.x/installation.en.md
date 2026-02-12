@@ -4,6 +4,8 @@ comments: true
 
 # Installation
 
+!!! tip "Advanced Server Installation"
+    If you are installing PaddleOCR on a high-performance server with modern NVIDIA GPUs (RTX 40/50 series), Python 3.13+, or encountering compatibility issues, please refer to the [Advanced Server Installation Guide](deployment/advanced_server_installation.en.md) for detailed instructions and troubleshooting.
 
 # 1. Install PaddlePaddle Framework
 

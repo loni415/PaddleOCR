@@ -119,6 +119,7 @@ plugins:
             PaddleOCR-VL 华为昇腾 NPU 环境配置教程: PaddleOCR-VL Huawei Ascend NPU Environment Configuration Tutorial
             PaddleOCR-VL Apple Silicon 环境配置教程: PaddleOCR-VL Apple Silicon Environment Configuration Tutorial
             推理部署: Model Deploy
+            高性能服务器安装指南: Advanced Server Installation Guide
             高性能推理: High-Performance Inference
             打包PaddleOCR项目: Package PaddleOCR Projects
             获取ONNX模型: Obtaining ONNX Models
@@ -315,6 +316,7 @@ nav:
     - PaddleOCR-VL 华为昇腾 NPU 环境配置教程: version3.x/pipeline_usage/PaddleOCR-VL-Huawei-Ascend-NPU.md
     - PaddleOCR-VL Apple Silicon 环境配置教程: version3.x/pipeline_usage/PaddleOCR-VL-Apple-Silicon.md
   - 推理部署:
+    - 高性能服务器安装指南: version3.x/deployment/advanced_server_installation.md
     - 高性能推理: version3.x/deployment/high_performance_inference.md
     - 获取ONNX模型: version3.x/deployment/obtaining_onnx_models.md
     - 端侧部署: version3.x/deployment/on_device_deployment.md
